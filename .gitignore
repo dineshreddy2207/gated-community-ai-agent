@@ -1,0 +1,30 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+ml/
+
+# Chroma DB (IMPORTANT for CrewAI projects)
+chroma_db/
+chroma.sqlite3/
+*.sqlite3
+
+# If using persistent Chroma storage folder
+chroma/
+.chromadb/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
